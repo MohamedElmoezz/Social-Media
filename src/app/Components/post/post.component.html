@@ -1,0 +1,11 @@
+<div class="container my-4">
+  <div class="row align-items-center flex-column">
+    <button class="btn btn-primary mb-3" routerLink="/AddPost">Add Post</button>
+    @for(ele of posts; track ele.id){
+      <app-single-post class="col-lg-6" [post]="ele" (deletedPost)="removePost($event)"></app-single-post>
+    }
+    @empty {
+      <h2>NO Posts Found:(</h2>
+    }
+  </div>
+</div>

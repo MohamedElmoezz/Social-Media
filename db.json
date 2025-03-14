@@ -1,0 +1,66 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "postContent": "a title",
+      "postImg": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/18acd369-ea44-471b-aeeb-9e6e8e3ed9d5/dfnxak0-a0a19958-0048-4def-b585-a3c605c9ee85.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzE4YWNkMzY5LWVhNDQtNDcxYi1hZWViLTllNmU4ZTNlZDlkNVwvZGZueGFrMC1hMGExOTk1OC0wMDQ4LTRkZWYtYjU4NS1hM2M2MDVjOWVlODUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.nPi0fe6A8EDILpB7k3RPUfWaNIxqQJi_NdkinPfQ1eM",
+      "isLiked": false,
+      "createdOn": "12-1-2002",
+      "userId": 2,
+      "body": "samer 3m el magal"
+    },
+    {
+      "id": "3",
+      "postContent": "a title",
+      "postImg": "https://wallpapercave.com/wp/wp12459723.jpg",
+      "isLiked": false,
+      "createdOn": "12-1-2025",
+      "userId": 1
+    },
+    {
+      "id": "4",
+      "postContent": "a title",
+      "postImg": "https://www.pixelstalk.net/wp-content/uploads/image11/Spiderman-in-a-colorful-comic-book-style-leaping-towards-the-viewer.jpg",
+      "isLiked": false,
+      "createdOn": "12-1-2002",
+      "userId": 4
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "userName": "Ahmed Khaled",
+      "profileImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-C_UAhXq9GfuGO452EEzfbKnh1viQB9EDBQ&s",
+      "email": "ahmed.khaled@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "userName": "Mohamed Ahmed",
+      "profileImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-C_UAhXq9GfuGO452EEzfbKnh1viQB9EDBQ&s",
+      "email": "mohamed.ahmed@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "3",
+      "userName": "Hossam Ahmed",
+      "profileImage": "dfdfhj",
+      "email": "hossam.ahmed@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "4",
+      "userName": "Mahmoud Maher",
+      "profileImage": "dfdfhj",
+      "email": "mahmoud.maher@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "44",
+      "name": "test",
+      "userImg": "ffffff",
+      "email": "test@gmail.com",
+      "password": "1234"
+    }
+  ]
+}
